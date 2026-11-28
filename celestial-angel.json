@@ -1,0 +1,36 @@
+{
+  "name": "Celestial Angel 🪽",
+  "description": "Blue celestial anime theme",
+  "authors": [
+    {
+      "name": "dierloverxd-lang",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#101936", "#eef3ff", "#080d20"],
+    "BACKGROUND_SECONDARY": ["#142348", "#e3ebff", "#0d1630"],
+    "BACKGROUND_TERTIARY": ["#0b1430", "#f5f7ff", "#050a18"],
+    "HEADER_PRIMARY": ["#eaf2ff", "#26345c", "#dce8ff"],
+    "HEADER_SECONDARY": ["#b8c9f5", "#596b9a", "#9eafd9"],
+    "TEXT_NORMAL": ["#dce8ff", "#34436d", "#dce8ff"],
+    "TEXT_MUTED": ["#9eafd9", "#7180a8", "#8298c8"],
+    "BRAND_NEW": ["#769bff", "#5278d6", "#769bff"]
+  },
+  "rawColors": {
+    "BRAND_500": "#6489f5",
+    "BRAND_560": "#5275dc",
+    "PRIMARY_500": "#526fc4",
+    "PRIMARY_600": "#1a2b55",
+    "PRIMARY_630": "#17264b",
+    "PRIMARY_660": "#142142",
+    "PRIMARY_700": "#101b38",
+    "PRIMARY_800": "#0b1430"
+  },
+  "background": {
+    "blur": 0.1,
+    "url": "https://raw.githubusercontent.com/dierloverxd-lang/celestial-angel/main/b57475c6e638c9ad0feed1c8c0feebf9.jpg",
+    "alpha": 0.9
+  }
+}
